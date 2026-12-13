@@ -1,0 +1,3018 @@
+[
+  {
+    "id": "fc_d1_kt_0",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'Telegraph'?",
+    "back": "Early electric system that sent coded messages along wires",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_1",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'Telephone exchange'?",
+    "back": "Facility that connects calls between subscribers",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_2",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'STD / ISD'?",
+    "back": "Subscriber Trunk Dialling / International Subscriber Dialling",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_3",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'PCO'?",
+    "back": "Public Call Office, the public phone booths of the 1980s and 90s",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_4",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'GSM'?",
+    "back": "Global System for Mobile Communications, the main 2G standard",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_5",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'SMS / MMS'?",
+    "back": "Short Message Service / Multimedia Messaging Service",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_6",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'LTE'?",
+    "back": "Long Term Evolution, the main 4G technology",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_kt_7",
+    "domain": 1,
+    "type": "Key Term",
+    "front": "[Domain 01] What is 'HLR / VLR'?",
+    "back": "Home and Visitor Location Registers in a mobile network",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_qr_0",
+    "domain": 1,
+    "type": "Quick Revision",
+    "front": "[Domain 01] Recall this key revision point #1 from 'History of Telecommunications and Its Evolution':",
+    "back": "India's telegraph began in 1850 (Kolkata to Diamond Harbour); the telegram ended in 2013.",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_qr_1",
+    "domain": 1,
+    "type": "Quick Revision",
+    "front": "[Domain 01] Recall this key revision point #2 from 'History of Telecommunications and Its Evolution':",
+    "back": "Bell's telephone: 1876. India's first exchanges: 1882. First automatic exchange: Shimla (1913-14). First STD: Lucknow-Kanpur.",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_qr_2",
+    "domain": 1,
+    "type": "Quick Revision",
+    "front": "[Domain 01] Recall this key revision point #3 from 'History of Telecommunications and Its Evolution':",
+    "back": "India joined the ITU in 1869. C-DOT: 1984. P&T split: 1985. TRAI: 1997. BSNL: 2000.",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_qr_3",
+    "domain": 1,
+    "type": "Quick Revision",
+    "front": "[Domain 01] Recall this key revision point #4 from 'History of Telecommunications and Its Evolution':",
+    "back": "First mobile call: 31 July 1995 (Writers' Building, Kolkata to Sanchar Bhawan, New Delhi). Internet by VSNL: 15 August 1995.",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d1_qr_4",
+    "domain": 1,
+    "type": "Quick Revision",
+    "front": "[Domain 01] Recall this key revision point #5 from 'History of Telecommunications and Its Evolution':",
+    "back": "1G analog voice; 2G digital voice & SMS; 3G mobile internet; 4G all-IP broadband; 5G from 1 October 2022.",
+    "hint": "Page 5-9"
+  },
+  {
+    "id": "fc_d2_kt_0",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'DoT'?",
+    "back": "Department of Telecommunications, Ministry of Communications",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_1",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'TRAI / TDSAT'?",
+    "back": "Regulator (1997) / Disputes and appeals tribunal",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_2",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'LSA'?",
+    "back": "Licensed Service Area; 22 in India",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_3",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'BTS'?",
+    "back": "Base Transceiver Station, the mobile tower",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_4",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'Handover'?",
+    "back": "Passing a live call from one cell to the next",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_5",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'Bandwidth'?",
+    "back": "Capacity of a channel to carry data",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_6",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'Tele-density'?",
+    "back": "Telephone connections per 100 people",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_7",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'EMF / RF'?",
+    "back": "Electromagnetic Field / Radio Frequency",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_kt_8",
+    "domain": 2,
+    "type": "Key Term",
+    "front": "[Domain 02] What is 'ICNIRP'?",
+    "back": "International Commission on Non-Ionizing Radiation Protection",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_qr_0",
+    "domain": 2,
+    "type": "Quick Revision",
+    "front": "[Domain 02] Recall this key revision point #1 from 'General Awareness about DoT and the Telecom Sector':",
+    "back": "Ministry of Communications = DoT + Department of Posts. DoT HQ: Sanchar Bhawan, New Delhi. Telecom is in the Union List.",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_qr_1",
+    "domain": 2,
+    "type": "Quick Revision",
+    "front": "[Domain 02] Recall this key revision point #2 from 'General Awareness about DoT and the Telecom Sector':",
+    "back": "TRAI regulates tariffs & QoS; TDSAT settles disputes; TEC sets standards & certifies equipment; ITU is in Geneva; World Telecom Day is 17 May.",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_qr_2",
+    "domain": 2,
+    "type": "Quick Revision",
+    "front": "[Domain 02] Recall this key revision point #3 from 'General Awareness about DoT and the Telecom Sector':",
+    "back": "Frequency is measured in hertz; 1 GHz = 1000 MHz; radio waves travel at the speed of light; sound is not electromagnetic.",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_qr_3",
+    "domain": 2,
+    "type": "Quick Revision",
+    "front": "[Domain 02] Recall this key revision point #4 from 'General Awareness about DoT and the Telecom Sector':",
+    "back": "DoT sets tower EMF limits: 1/10th of ICNIRP in 2012; for 5G raised to 5 W/m² (2025) and 10 W/m² (2026); now aligned with ICNIRP. Check towers on Tarang Sanchar.",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d2_qr_4",
+    "domain": 2,
+    "type": "Quick Revision",
+    "front": "[Domain 02] Recall this key revision point #5 from 'General Awareness about DoT and the Telecom Sector':",
+    "back": "Disasters: Cell Broadcast, COW, Intra-Circle Roaming, Ham radio, and 112 through any network.",
+    "hint": "Page 10-15"
+  },
+  {
+    "id": "fc_d3_kt_0",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'OFC / FTTH'?",
+    "back": "Optical Fibre Cable / Fibre To The Home",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_1",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'GPON'?",
+    "back": "Gigabit Passive Optical Network",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_2",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'RAN'?",
+    "back": "Radio Access Network, the phone-to-tower link",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_3",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'Backhaul'?",
+    "back": "Link from tower to core network (fibre or microwave)",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_4",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'DNS / URL'?",
+    "back": "Domain Name System / Uniform Resource Locator",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_5",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'ISP / IXP'?",
+    "back": "Internet Service Provider / Internet Exchange Point",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_6",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'CSC'?",
+    "back": "Common Services Centre",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_kt_7",
+    "domain": 3,
+    "type": "Key Term",
+    "front": "[Domain 03] What is 'Mbps'?",
+    "back": "Megabits per second",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_qr_0",
+    "domain": 3,
+    "type": "Quick Revision",
+    "front": "[Domain 03] Recall this key revision point #1 from 'Digital India and Telecom Infrastructure':",
+    "back": "Digital India: launched 2015; three vision areas: infrastructure, services on demand, empowerment.",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_qr_1",
+    "domain": 3,
+    "type": "Quick Revision",
+    "front": "[Domain 03] Recall this key revision point #2 from 'Digital India and Telecom Infrastructure':",
+    "back": "Optical fibre works by total internal reflection of light; submarine cables carry 95%+ of international traffic; main landing hub: Mumbai.",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_qr_2",
+    "domain": 3,
+    "type": "Quick Revision",
+    "front": "[Domain 03] Recall this key revision point #3 from 'Digital India and Telecom Infrastructure':",
+    "back": "Tower to core = backhaul. Phone to tower = RAN.",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_qr_3",
+    "domain": 3,
+    "type": "Quick Revision",
+    "front": "[Domain 03] Recall this key revision point #4 from 'Digital India and Telecom Infrastructure':",
+    "back": "IPv4 = 32 bits, IPv6 = 128 bits; DNS turns names into IP addresses; 1 byte = 8 bits; 100 Mbps ≈ 12.5 MB/s.",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d3_qr_4",
+    "domain": 3,
+    "type": "Quick Revision",
+    "front": "[Domain 03] Recall this key revision point #5 from 'Digital India and Telecom Infrastructure':",
+    "back": "NBM 2.0 targets for 2030: 2.70 lakh villages on fibre, 90% anchor institutions, 100 Mbps, 30% green towers.",
+    "hint": "Page 16-20"
+  },
+  {
+    "id": "fc_d4_kt_0",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'UPI / NPCI'?",
+    "back": "Unified Payments Interface / National Payments Corporation of India",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_1",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is '*99#'?",
+    "back": "USSD code for UPI banking on basic phones",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_2",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'JAM'?",
+    "back": "Jan Dhan, Aadhaar, Mobile",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_3",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'DBT'?",
+    "back": "Direct Benefit Transfer",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_4",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'PM-WANI'?",
+    "back": "Prime Minister Wi-Fi Access Network Interface",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_5",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'PDO / PDOA'?",
+    "back": "Public Data Office / PDO Aggregator",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_6",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'CBuD'?",
+    "back": "Call Before u Dig",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_kt_7",
+    "domain": 4,
+    "type": "Key Term",
+    "front": "[Domain 04] What is 'IMC'?",
+    "back": "India Mobile Congress",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_qr_0",
+    "domain": 4,
+    "type": "Quick Revision",
+    "front": "[Domain 04] Recall this key revision point #1 from 'Important National Initiatives and Achievements':",
+    "back": "India: 2nd-largest telecom market; internet connections crossed 100 crore in 2025; fastest 5G rollout.",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_qr_1",
+    "domain": 4,
+    "type": "Quick Revision",
+    "front": "[Domain 04] Recall this key revision point #2 from 'Important National Initiatives and Achievements':",
+    "back": "UPI developed by NPCI; *99# works without internet; JAM = Jan Dhan, Aadhaar, Mobile.",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_qr_2",
+    "domain": 4,
+    "type": "Quick Revision",
+    "front": "[Domain 04] Recall this key revision point #3 from 'Important National Initiatives and Achievements':",
+    "back": "PM-WANI (2020): PDOs need no licence or fee; PDOAs aggregate; Central Registry run by C-DOT.",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d4_qr_3",
+    "domain": 4,
+    "type": "Quick Revision",
+    "front": "[Domain 04] Recall this key revision point #4 from 'Important National Initiatives and Achievements':",
+    "back": "CBuD protects underground utilities; Sanchar Mitra involves students; SACHET (NDMA) sends disaster alerts.",
+    "hint": "Page 21-23"
+  },
+  {
+    "id": "fc_d5_kt_0",
+    "domain": 5,
+    "type": "Key Term",
+    "front": "[Domain 05] What is 'CEIR'?",
+    "back": "Central Equipment Identity Register, blocks lost or stolen phones",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_kt_1",
+    "domain": 5,
+    "type": "Key Term",
+    "front": "[Domain 05] What is 'APK'?",
+    "back": "Android Package Kit; sideloading is risky",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_kt_2",
+    "domain": 5,
+    "type": "Key Term",
+    "front": "[Domain 05] What is 'VPN'?",
+    "back": "Virtual Private Network",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_kt_3",
+    "domain": 5,
+    "type": "Key Term",
+    "front": "[Domain 05] What is 'Juice jacking'?",
+    "back": "Data theft through a tampered public USB charging port",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_qr_0",
+    "domain": 5,
+    "type": "Quick Revision",
+    "front": "[Domain 05] Recall this key revision point #1 from 'Secure Usage of Mobile Devices and Mobile Applications':",
+    "back": "IMEI = 15 digits; dual-SIM = two IMEIs; check with *#06#; check SAR with *#07# (limit 1.6 W/kg over 1 g).",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_qr_1",
+    "domain": 5,
+    "type": "Quick Revision",
+    "front": "[Domain 05] Recall this key revision point #2 from 'Secure Usage of Mobile Devices and Mobile Applications':",
+    "back": "Lost phone: block SIM with operator -> police complaint -> block via CEIR on Sanchar Saathi.",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_qr_2",
+    "domain": 5,
+    "type": "Quick Revision",
+    "front": "[Domain 05] Recall this key revision point #3 from 'Secure Usage of Mobile Devices and Mobile Applications':",
+    "back": "Second-hand phone: KYM to 14422.",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_qr_3",
+    "domain": 5,
+    "type": "Quick Revision",
+    "front": "[Domain 05] Recall this key revision point #4 from 'Secure Usage of Mobile Devices and Mobile Applications':",
+    "back": "Apps only from official stores; deny unnecessary permissions; never install unknown .apk files.",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_qr_4",
+    "domain": 5,
+    "type": "Quick Revision",
+    "front": "[Domain 05] Recall this key revision point #5 from 'Secure Usage of Mobile Devices and Mobile Applications':",
+    "back": "Strong unique passwords + MFA; https = secure; avoid banking on public Wi-Fi.",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d5_qr_5",
+    "domain": 5,
+    "type": "Quick Revision",
+    "front": "[Domain 05] Recall this key revision point #6 from 'Secure Usage of Mobile Devices and Mobile Applications':",
+    "back": "Panic button: power button three times -> 112.",
+    "hint": "Page 24-27"
+  },
+  {
+    "id": "fc_d6_kt_0",
+    "domain": 6,
+    "type": "Key Term",
+    "front": "[Domain 06] What is 'Phishing / Smishing / Vishing'?",
+    "back": "Fake message/site, SMS phishing, voice-call phishing",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_kt_1",
+    "domain": 6,
+    "type": "Key Term",
+    "front": "[Domain 06] What is 'Chakshu / TAFCOP'?",
+    "back": "Sanchar Saathi tools for suspected fraud reporting & checking SIMs in your name",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_kt_2",
+    "domain": 6,
+    "type": "Key Term",
+    "front": "[Domain 06] What is 'FRI'?",
+    "back": "Financial Fraud Risk Indicator (DoT, May 2025)",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_kt_3",
+    "domain": 6,
+    "type": "Key Term",
+    "front": "[Domain 06] What is 'UCC / DND'?",
+    "back": "Unsolicited Commercial Communication / Do Not Disturb (1909)",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_kt_4",
+    "domain": 6,
+    "type": "Key Term",
+    "front": "[Domain 06] What is 'IT Act 66C / 66D'?",
+    "back": "Identity theft / Cheating by personation (66A struck down in 2015)",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_kt_5",
+    "domain": 6,
+    "type": "Key Term",
+    "front": "[Domain 06] What is 'DPDP Act 2023'?",
+    "back": "Data Principal (user) & Data Fiduciary (organisation)",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_qr_0",
+    "domain": 6,
+    "type": "Quick Revision",
+    "front": "[Domain 06] Recall this key revision point #1 from 'Consumer Protection and Cybersecurity':",
+    "back": "Smishing = SMS; vishing = voice; typosquatting = look-alike URL; digital arrest is always fake.",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_qr_1",
+    "domain": 6,
+    "type": "Quick Revision",
+    "front": "[Domain 06] Recall this key revision point #2 from 'Consumer Protection and Cybersecurity':",
+    "back": "Sanchar Saathi: Chakshu (within 30 days), TAFCOP, CEIR, KYM; spoofed +91 calls: 1963 / 1800-110-420.",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_qr_2",
+    "domain": 6,
+    "type": "Quick Revision",
+    "front": "[Domain 06] Recall this key revision point #3 from 'Consumer Protection and Cybersecurity':",
+    "back": "Money lost? 1930 & cybercrime.gov.in (I4C, MHA). Emergency: 112. Children: 1098. DND: 1909.",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_qr_3",
+    "domain": 6,
+    "type": "Quick Revision",
+    "front": "[Domain 06] Recall this key revision point #4 from 'Consumer Protection and Cybersecurity':",
+    "back": "Promotional calls: 140 series. SMS suffixes: -P, -S, -T, -G.",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_qr_4",
+    "domain": 6,
+    "type": "Quick Revision",
+    "front": "[Domain 06] Recall this key revision point #5 from 'Consumer Protection and Cybersecurity':",
+    "back": "Max SIMs: 9 (6 in J&K, Assam, NE). Port: PORT to 1900; no porting for 7 days after SIM swap; numbers reissued only after 90 days.",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d6_qr_5",
+    "domain": 6,
+    "type": "Quick Revision",
+    "front": "[Domain 06] Recall this key revision point #6 from 'Consumer Protection and Cybersecurity':",
+    "back": "IT Act 2000: 66C identity theft, 66D cheating by personation, 66A struck down. DPDP Act 2023: Data Principal, Data Fiduciary.",
+    "hint": "Page 28-34"
+  },
+  {
+    "id": "fc_d7_kt_0",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is '5G NR / gNB'?",
+    "back": "5G New Radio / 5G base station",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_1",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'eMBB, URLLC, mMTC'?",
+    "back": "The three 5G use-case families",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_2",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'Latency'?",
+    "back": "Delay for data to travel from source to destination",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_3",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'NSA / SA'?",
+    "back": "Non-Standalone (4G core) / Standalone (5G core)",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_4",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'VoLTE / VoNR'?",
+    "back": "Voice over LTE / Voice over New Radio",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_5",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'MIMO'?",
+    "back": "Multiple Input Multiple Output",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_6",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'Network slicing'?",
+    "back": "Virtual networks on one physical network",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_kt_7",
+    "domain": 7,
+    "type": "Key Term",
+    "front": "[Domain 07] What is 'ISAC'?",
+    "back": "Integrated Sensing and Communication",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_qr_0",
+    "domain": 7,
+    "type": "Quick Revision",
+    "front": "[Domain 07] Recall this key revision point #1 from '5G and Next-Generation Telecommunications':",
+    "back": "5G launched in India on 1 October 2022; uses non-ionising radio waves.",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_qr_1",
+    "domain": 7,
+    "type": "Quick Revision",
+    "front": "[Domain 07] Recall this key revision point #2 from '5G and Next-Generation Telecommunications':",
+    "back": "IMT-2020: peak 20 Gbps; URLLC ~1 ms; up to 1 million devices/km².",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_qr_2",
+    "domain": 7,
+    "type": "Quick Revision",
+    "front": "[Domain 07] Recall this key revision point #3 from '5G and Next-Generation Telecommunications':",
+    "back": "eMBB = speed; URLLC = reliability & low delay; mMTC = massive IoT.",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_qr_3",
+    "domain": 7,
+    "type": "Quick Revision",
+    "front": "[Domain 07] Recall this key revision point #4 from '5G and Next-Generation Telecommunications':",
+    "back": "SA uses 5G Core; Jio launched first SA 5G. 4G core = EPC.",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d7_qr_4",
+    "domain": 7,
+    "type": "Quick Revision",
+    "front": "[Domain 07] Recall this key revision point #5 from '5G and Next-Generation Telecommunications':",
+    "back": "5G Testbed led by IIT Madras. Bharat 6G Vision (2023): 6G by 2030; Bharat 6G Alliance targets 10% of 6G patents.",
+    "hint": "Page 35-38"
+  },
+  {
+    "id": "fc_d8_kt_0",
+    "domain": 8,
+    "type": "Key Term",
+    "front": "[Domain 08] What is 'Atmanirbhar Bharat'?",
+    "back": "Self-reliant India",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_kt_1",
+    "domain": 8,
+    "type": "Key Term",
+    "front": "[Domain 08] What is 'PLI / DLI'?",
+    "back": "Production Linked Incentive / Design Linked Incentive",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_kt_2",
+    "domain": 8,
+    "type": "Key Term",
+    "front": "[Domain 08] What is 'C-DOT'?",
+    "back": "Centre for Development of Telematics (1984)",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_kt_3",
+    "domain": 8,
+    "type": "Key Term",
+    "front": "[Domain 08] What is 'TSDSI'?",
+    "back": "India's telecom standards body; behind 5Gi",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_kt_4",
+    "domain": 8,
+    "type": "Key Term",
+    "front": "[Domain 08] What is 'MTCTE'?",
+    "back": "Mandatory Testing and Certification of Telecom Equipment",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_kt_5",
+    "domain": 8,
+    "type": "Key Term",
+    "front": "[Domain 08] What is 'Open RAN'?",
+    "back": "Open, multi-vendor radio access network",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_qr_0",
+    "domain": 8,
+    "type": "Quick Revision",
+    "front": "[Domain 08] Recall this key revision point #1 from 'Indigenous Technology and Manufacturing':",
+    "back": "Make in India: 2014. India Semiconductor Mission: 2021. India: 2nd-largest mobile phone producer.",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_qr_1",
+    "domain": 8,
+    "type": "Quick Revision",
+    "front": "[Domain 08] Recall this key revision point #2 from 'Indigenous Technology and Manufacturing':",
+    "back": "Indigenous 4G stack: C-DOT core, Tejas Networks RAN, TCS integrator, rolled out by BSNL; upgradable to 5G.",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_qr_2",
+    "domain": 8,
+    "type": "Quick Revision",
+    "front": "[Domain 08] Recall this key revision point #3 from 'Indigenous Technology and Manufacturing':",
+    "back": "Swadeshi 4G launched 27 September 2025 from Jharsuguda, Odisha.",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_qr_3",
+    "domain": 8,
+    "type": "Quick Revision",
+    "front": "[Domain 08] Recall this key revision point #4 from 'Indigenous Technology and Manufacturing':",
+    "back": "5Gi: India's 5G standard via TSDSI, accepted by ITU in 2021, for rural coverage.",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d8_qr_4",
+    "domain": 8,
+    "type": "Quick Revision",
+    "front": "[Domain 08] Recall this key revision point #5 from 'Indigenous Technology and Manufacturing':",
+    "back": "TEC certifies equipment under MTCTE; BIS certifies phones & chargers; ITI was first post-independence PSU.",
+    "hint": "Page 39-42"
+  },
+  {
+    "id": "fc_d9_kt_0",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'GP'?",
+    "back": "Gram Panchayat",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_kt_1",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'NOFN'?",
+    "back": "National Optical Fibre Network, BharatNet's original name (2011)",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_kt_2",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'BBNL'?",
+    "back": "Bharat Broadband Network Limited, merged into BSNL in 2022",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_kt_3",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'USOF / DBN'?",
+    "back": "Universal Service Obligation Fund / Digital Bharat Nidhi",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_kt_4",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'Ring topology'?",
+    "back": "Closed loop that reroutes traffic if a cable is cut",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_kt_5",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'OPGW'?",
+    "back": "Optical Ground Wire on power transmission lines",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_kt_6",
+    "domain": 9,
+    "type": "Key Term",
+    "front": "[Domain 09] What is 'CANI / KLI'?",
+    "back": "Chennai-Andaman & Nicobar / Kochi-Lakshadweep cables",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_qr_0",
+    "domain": 9,
+    "type": "Quick Revision",
+    "front": "[Domain 09] Recall this key revision point #1 from 'BharatNet and Rural Connectivity':",
+    "back": "BharatNet: fibre broadband to all GPs; began as NOFN in 2011; ~2.5 lakh GPs originally.",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_qr_1",
+    "domain": 9,
+    "type": "Quick Revision",
+    "front": "[Domain 09] Recall this key revision point #2 from 'BharatNet and Rural Connectivity':",
+    "back": "BBNL merged into BSNL in 2022; DoT responsible; funded by DBN.",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_qr_2",
+    "domain": 9,
+    "type": "Quick Revision",
+    "front": "[Domain 09] Recall this key revision point #3 from 'BharatNet and Rural Connectivity':",
+    "back": "Amended BharatNet (2023): ~2.64 lakh GPs, ~3.8 lakh villages, IP-MPLS ring, BSNL as PMA, 1.5 crore home connections.",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_qr_3",
+    "domain": 9,
+    "type": "Quick Revision",
+    "front": "[Domain 09] Recall this key revision point #4 from 'BharatNet and Rural Connectivity':",
+    "back": "4G Saturation (July 2022): ~24,680 villages, by BSNL with indigenous 4G.",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d9_qr_4",
+    "domain": 9,
+    "type": "Quick Revision",
+    "front": "[Domain 09] Recall this key revision point #5 from 'BharatNet and Rural Connectivity':",
+    "back": "CANI: Chennai-Andaman, ~2,300 km, USOF funded. KLI: Kochi-Lakshadweep.",
+    "hint": "Page 43-46"
+  },
+  {
+    "id": "fc_d10_kt_0",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'AI / ML'?",
+    "back": "Artificial Intelligence / Machine Learning",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_kt_1",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'IoT'?",
+    "back": "Internet of Things",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_kt_2",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'M2M'?",
+    "back": "Machine to Machine; 13-digit numbers in India",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_kt_3",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'Edge computing'?",
+    "back": "Processing data close to where it is created",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_kt_4",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'NFC / Li-Fi'?",
+    "back": "Near Field Communication / Light Fidelity",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_kt_5",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'QKD'?",
+    "back": "Quantum Key Distribution",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_kt_6",
+    "domain": 10,
+    "type": "Key Term",
+    "front": "[Domain 10] What is 'TTDF'?",
+    "back": "Telecom Technology Development Fund",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_qr_0",
+    "domain": 10,
+    "type": "Quick Revision",
+    "front": "[Domain 10] Recall this key revision point #1 from 'Research, Innovation and Emerging Technologies':",
+    "back": "AI predicts faults, optimises traffic and detects spam; use AI responsibly.",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_qr_1",
+    "domain": 10,
+    "type": "Quick Revision",
+    "front": "[Domain 10] Recall this key revision point #2 from 'Research, Innovation and Emerging Technologies':",
+    "back": "IoT connects things; M2M needs no human; M2M SIMs have 13-digit numbers.",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_qr_2",
+    "domain": 10,
+    "type": "Quick Revision",
+    "front": "[Domain 10] Recall this key revision point #3 from 'Research, Innovation and Emerging Technologies':",
+    "back": "Edge computing reduces delay by processing nearby; cloud stores data on remote servers.",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_qr_3",
+    "domain": 10,
+    "type": "Quick Revision",
+    "front": "[Domain 10] Recall this key revision point #4 from 'Research, Innovation and Emerging Technologies':",
+    "back": "TTDF: R&D grants for start-ups, MSMEs, academia; 5% of DBN collections.",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d10_qr_4",
+    "domain": 10,
+    "type": "Quick Revision",
+    "front": "[Domain 10] Recall this key revision point #5 from 'Research, Innovation and Emerging Technologies':",
+    "back": "100 5G Use Case Labs, announced in Budget 2023-24.",
+    "hint": "Page 47-49"
+  },
+  {
+    "id": "fc_d11_kt_0",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'WPC / NFAP'?",
+    "back": "Wireless Planning & Coordination Wing / National Frequency Allocation Plan",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_kt_1",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'SACFA'?",
+    "back": "Standing Advisory Committee on Radio Frequency Allocation",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_kt_2",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'Guard band'?",
+    "back": "Unused gap between neighbouring bands",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_kt_3",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'AGR'?",
+    "back": "Adjusted Gross Revenue",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_kt_4",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'RoW'?",
+    "back": "Right of Way",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_kt_5",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'CNPN'?",
+    "back": "Captive Non-Public Network (private 5G)",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_kt_6",
+    "domain": 11,
+    "type": "Key Term",
+    "front": "[Domain 11] What is 'NSDTS'?",
+    "back": "National Security Directive on Telecom Sector",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_qr_0",
+    "domain": 11,
+    "type": "Quick Revision",
+    "front": "[Domain 11] Recall this key revision point #1 from 'Telecom Reforms and Spectrum Management':",
+    "back": "Spectrum owned by Govt, managed by DoT; WPC prepares NFAP; auctions give right to use for a fixed period.",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_qr_1",
+    "domain": 11,
+    "type": "Quick Revision",
+    "front": "[Domain 11] Recall this key revision point #2 from 'Telecom Reforms and Spectrum Management':",
+    "back": "700 MHz = coverage; 3.3-3.6 GHz (n78) = 5G mid-band; 26 GHz = mmWave capacity.",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_qr_2",
+    "domain": 11,
+    "type": "Quick Revision",
+    "front": "[Domain 11] Recall this key revision point #3 from 'Telecom Reforms and Spectrum Management':",
+    "back": "Telecom Act 2023 passed 20-21 Dec 2023; Sec 60 repealed 1885 & 1933 Acts (1950 Act repealed separately); USOF -> DBN; sandboxes in Sec 27.",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_qr_3",
+    "domain": 11,
+    "type": "Quick Revision",
+    "front": "[Domain 11] Recall this key revision point #4 from 'Telecom Reforms and Spectrum Management':",
+    "back": "Cyber Security Rules 2024: report incidents within 6 hours. False info for SIM: up to 3 years / ₹50 lakh.",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d11_qr_4",
+    "domain": 11,
+    "type": "Quick Revision",
+    "front": "[Domain 11] Recall this key revision point #5 from 'Telecom Reforms and Spectrum Management':",
+    "back": "NTP 1999: revenue sharing. ILD opened 2002. NDCP 2018: Connect, Propel, Secure India. 2021: AGR reform, 100% FDI.",
+    "hint": "Page 50-54"
+  },
+  {
+    "id": "fc_d12_kt_0",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'GEO / LEO'?",
+    "back": "Geostationary orbit (~36,000 km) / Low Earth Orbit (~500-2,000 km)",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_1",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'Transponder'?",
+    "back": "Receives, amplifies, shifts frequency and retransmits signals",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_2",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'Uplink / Downlink'?",
+    "back": "Ground to satellite / Satellite to ground",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_3",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'VSAT'?",
+    "back": "Very Small Aperture Terminal",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_4",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'GNSS / GPS'?",
+    "back": "Global Navigation Satellite System / Global Positioning System",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_5",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'NavIC'?",
+    "back": "India's regional navigation system (ISRO)",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_6",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'GMPCS'?",
+    "back": "Global Mobile Personal Communication by Satellite",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_kt_7",
+    "domain": 12,
+    "type": "Key Term",
+    "front": "[Domain 12] What is 'IN-SPACe'?",
+    "back": "Single-window agency for private space activity",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_qr_0",
+    "domain": 12,
+    "type": "Quick Revision",
+    "front": "[Domain 12] Recall this key revision point #1 from 'Satellite Communications and Connectivity':",
+    "back": "Sputnik 1: 1957. Aryabhata: 1975. ISRO builds GSAT; INSAT/GSAT for communication, TV & weather.",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_qr_1",
+    "domain": 12,
+    "type": "Quick Revision",
+    "front": "[Domain 12] Recall this key revision point #2 from 'Satellite Communications and Connectivity':",
+    "back": "GEO ≈ 36,000 km, 24-hr orbit, appears fixed, more delay. LEO ≈ 500-2,000 km, low delay, needs thousands of satellites.",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_qr_2",
+    "domain": 12,
+    "type": "Quick Revision",
+    "front": "[Domain 12] Recall this key revision point #3 from 'Satellite Communications and Connectivity':",
+    "back": "VSAT links remote banks & ATMs; satellite phones need no towers.",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_qr_3",
+    "domain": 12,
+    "type": "Quick Revision",
+    "front": "[Domain 12] Recall this key revision point #4 from 'Satellite Communications and Connectivity':",
+    "back": "GPS works without SIM or data. NavIC (ISRO) covers India + 1,500 km.",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_d12_qr_4",
+    "domain": 12,
+    "type": "Quick Revision",
+    "front": "[Domain 12] Recall this key revision point #5 from 'Satellite Communications and Connectivity':",
+    "back": "DoT issues GMPCS licences; IN-SPACe authorises private space activity.",
+    "hint": "Page 55-57"
+  },
+  {
+    "id": "fc_num_0",
+    "domain": 1,
+    "type": "Fact & Number",
+    "front": "Date of India's first commercial mobile call (and who called whom)?",
+    "back": "31 July 1995 — Jyoti Basu (CM, West Bengal, Kolkata) called Sukh Ram (Union Minister of Communications, New Delhi).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_1",
+    "domain": 1,
+    "type": "Fact & Number",
+    "front": "Date VSNL launched commercial public internet in India (and when Tata acquired it)?",
+    "back": "15 August 1995 (acquired by Tata Group in 2002).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_2",
+    "domain": 1,
+    "type": "Fact & Number",
+    "front": "What prefix became mandatory in January 2021 for landline-to-mobile calls?",
+    "back": "Prefix 0.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_3",
+    "domain": 1,
+    "type": "Fact & Number",
+    "front": "Theoretical peak speed of GPRS (2.5G) & ITU IMT-2000 3G speed targets?",
+    "back": "GPRS ~171 kbps; 3G IMT-2000: ~2 Mbps stationary, 384 kbps moving.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_4",
+    "domain": 2,
+    "type": "Fact & Number",
+    "front": "How many Licensed Service Areas (LSAs) does India have, and what were they earlier called?",
+    "back": "22 LSAs; earlier called TERM cells, and before that VTM cells.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_5",
+    "domain": 2,
+    "type": "Fact & Number",
+    "front": "India's 5G base station EMF exposure limit progression (2012 -> Feb 2025 -> Sep 2026)?",
+    "back": "2012: 1/10th of ICNIRP (1 W/m²); Feb 2025: 5 W/m²; Sep 2026: 10 W/m² (aligned with ICNIRP).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_6",
+    "domain": 2,
+    "type": "Fact & Number",
+    "front": "How often must operators submit EMF self-certification for a BTS?",
+    "back": "At installation, after any upgrade, and once every 3 years.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_7",
+    "domain": 2,
+    "type": "Fact & Number",
+    "front": "RF spectrum frequency range & FM radio broadcast band?",
+    "back": "RF range: ~3 kHz to 300 GHz; FM radio: ~88-108 MHz.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_8",
+    "domain": 3,
+    "type": "Fact & Number",
+    "front": "Percentage of India's international internet & voice traffic carried by submarine cables?",
+    "back": "Over 95% (5 landing cities: Mumbai [main hub], Chennai, Kochi, Tuticorin, Thiruvananthapuram).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_9",
+    "domain": 3,
+    "type": "Fact & Number",
+    "front": "Convert 100 Mbps into megabytes per second (MB/s).",
+    "back": "12.5 MB/s (divide Mbps by 8 because 1 byte = 8 bits).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_10",
+    "domain": 3,
+    "type": "Fact & Number",
+    "front": "Four NBM 2.0 targets for 2030?",
+    "back": "2.70 lakh villages on OFC (95% uptime), 90% anchor institutions with broadband, >=100 Mbps avg fixed download, 30% sustainable-energy towers.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_11",
+    "domain": 4,
+    "type": "Fact & Number",
+    "front": "When did India's internet connections and broadband connections cross 100 crore?",
+    "back": "Total internet: June 2025; Broadband alone: November 2025 (TRAI data).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_12",
+    "domain": 4,
+    "type": "Fact & Number",
+    "front": "PM-WANI approval date, PDO licence/fee rule, and Central Registry operator?",
+    "back": "Approved December 2020; PDOs need NO licence and NO fee; Central Registry maintained by C-DOT.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_13",
+    "domain": 5,
+    "type": "Fact & Number",
+    "front": "IMEI length, check code, SAR limit in India, and SAR check code?",
+    "back": "IMEI: 15 digits (*#06#); SAR limit: 1.6 W/kg averaged over 1 g of tissue (*#07#).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_14",
+    "domain": 5,
+    "type": "Fact & Number",
+    "front": "Panic button activation on Indian phones?",
+    "back": "Press the power button 3 times quickly -> calls 112.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_15",
+    "domain": 6,
+    "type": "Fact & Number",
+    "front": "Chakshu reporting window for suspected fraud?",
+    "back": "Within the last 30 days (even if no money was lost).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_16",
+    "domain": 6,
+    "type": "Fact & Number",
+    "front": "Maximum mobile connections per person in India (and exception states)?",
+    "back": "9 across all operators; 6 in Jammu & Kashmir, Assam, and the North-East.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_17",
+    "domain": 6,
+    "type": "Fact & Number",
+    "front": "SIM replacement porting lock, port withdrawal window, and disconnected number cooling period?",
+    "back": "7 days no-porting after SIM replacement; 24-hour CANCEL window; at least 90 days before reissuing a disconnected number.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_18",
+    "domain": 6,
+    "type": "Fact & Number",
+    "front": "CERT-In 2022 system log retention period?",
+    "back": "180 days.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_19",
+    "domain": 7,
+    "type": "Fact & Number",
+    "front": "5G India launch date & IMT-2020 Speed/Delay/Scale targets?",
+    "back": "1 October 2022; peak 20 Gbps, ~1 ms latency, up to 1 million devices/km².",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_20",
+    "domain": 7,
+    "type": "Fact & Number",
+    "front": "6G timeline, Bharat 6G Vision year, patent target & potential speed?",
+    "back": "Commercial 6G ~2030; Bharat 6G Vision (2023); Bharat 6G Alliance targets 10% global 6G patents; up to 1 Tbps in THz bands.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_21",
+    "domain": 8,
+    "type": "Fact & Number",
+    "front": "Date & location of BSNL's Swadeshi 4G launch?",
+    "back": "27 September 2025 from Jharsuguda, Odisha (97,500+ towers commissioned).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_22",
+    "domain": 9,
+    "type": "Fact & Number",
+    "front": "4G Saturation approval date, target villages & village coverage criterion?",
+    "back": "27 July 2022; ~24,680 villages; >60% of ~20 key-spot samples stronger than about -110 dBm.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_23",
+    "domain": 9,
+    "type": "Fact & Number",
+    "front": "Length of the CANI submarine cable?",
+    "back": "About 2,300 km (Chennai to Andaman & Nicobar Islands, USOF funded).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_24",
+    "domain": 10,
+    "type": "Fact & Number",
+    "front": "M2M SIM number length vs ordinary mobile number length in India?",
+    "back": "M2M SIM = 13 digits; ordinary mobile = 10 digits.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_25",
+    "domain": 10,
+    "type": "Fact & Number",
+    "front": "TTDF funding share & Budget 2023-24 5G Use Case Labs count?",
+    "back": "5% of DBN collections earmarked for TTDF; 100 5G Use Case Labs.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_26",
+    "domain": 11,
+    "type": "Fact & Number",
+    "front": "Telecommunications Act, 2023 passage dates & repealed Acts?",
+    "back": "Passed 20-21 December 2023; Sec 60 repealed 1885 & 1933 Acts (1950 Act repealed separately).",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_27",
+    "domain": 11,
+    "type": "Fact & Number",
+    "front": "Penalty for false info to obtain a SIM & Telecom Cyber Security Rules incident reporting deadline?",
+    "back": "Up to 3 years imprisonment and/or up to ₹50 lakh fine; report cyber incidents within 6 hours.",
+    "hint": ""
+  },
+  {
+    "id": "fc_num_28",
+    "domain": 12,
+    "type": "Fact & Number",
+    "front": "GEO vs LEO altitude & NavIC coverage beyond India's borders?",
+    "back": "GEO ~36,000 km (35,786 km, 24h orbit); LEO ~500-2,000 km; NavIC covers India + ~1,500 km.",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_0",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? First experimental telegraph line, Kolkata to Diamond Harbour (Dr W. B. O'Shaughnessy)",
+    "back": "1850",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_1",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? India's first telegraph line officially opened between Kolkata and Diamond Harbour",
+    "back": "1851",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_2",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? India becomes a member of the International Telecommunication Union (ITU)",
+    "back": "1869",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_3",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Alexander Graham Bell invents the first practical telephone",
+    "back": "1876",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_4",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? First telephone exchanges in India (Kolkata, Mumbai, Chennai; 1881-82)",
+    "back": "1882",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_5",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Jagadish Chandra Bose demonstrates wireless millimetre waves in Kolkata",
+    "back": "1895",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_6",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? India's first automatic telephone exchange installed in Shimla",
+    "back": "1913-14",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_7",
+    "domain": 12,
+    "type": "Timeline",
+    "front": "When did this happen? Sputnik 1, the world's first artificial satellite, launched",
+    "back": "1957",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_8",
+    "domain": 12,
+    "type": "Timeline",
+    "front": "When did this happen? Aryabhata, India's first satellite, launched",
+    "back": "1975",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_9",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? C-DOT (Centre for Development of Telematics) set up under DoT",
+    "back": "1984",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_10",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Posts and Telegraphs split into Department of Posts and DoT",
+    "back": "1985",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_11",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Government invites private cellular bids in four metros",
+    "back": "1992",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_12",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Cellular licences (2 per city) issued in four metros (November)",
+    "back": "1994",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_13",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? India's first commercial mobile call (Jyoti Basu to Sukh Ram)",
+    "back": "1995 (31 Jul)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_14",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? VSNL launches public commercial internet services in India",
+    "back": "1995 (15 Aug)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_15",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? TRAI established under the TRAI Act, 1997",
+    "back": "1997",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_16",
+    "domain": 11,
+    "type": "Timeline",
+    "front": "When did this happen? National Telecom Policy 1999 shifts operators to revenue-sharing model",
+    "back": "1999",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_17",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? BSNL formed; IT Act, 2000 enacted; TDSAT created via TRAI Act amendment",
+    "back": "2000",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_18",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Tata Group acquires VSNL; ILD opened to private players (April 2002)",
+    "back": "2002",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_19",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? 3G mobile service launched in India (Delhi)",
+    "back": "2008",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_20",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? World's first commercial 4G (LTE) service launched in Stockholm",
+    "back": "2009",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_21",
+    "domain": 9,
+    "type": "Timeline",
+    "front": "When did this happen? BharatNet launched as National Optical Fibre Network (NOFN)",
+    "back": "2011",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_22",
+    "domain": 2,
+    "type": "Timeline",
+    "front": "When did this happen? India sets mobile tower EMF limits at one-tenth of ICNIRP limits",
+    "back": "2012",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_23",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? BSNL shuts down telegram service after 160+ years",
+    "back": "2013",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_24",
+    "domain": 8,
+    "type": "Timeline",
+    "front": "When did this happen? Make in India initiative launched",
+    "back": "2014",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_25",
+    "domain": 3,
+    "type": "Timeline",
+    "front": "When did this happen? Digital India programme launched; Supreme Court strikes down Section 66A of IT Act",
+    "back": "2015",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_26",
+    "domain": 1,
+    "type": "Timeline",
+    "front": "When did this happen? Vodafone India & Idea merge (Vi); NDCP 2018 & TRAI TCCCPR 2018",
+    "back": "2018",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_27",
+    "domain": 4,
+    "type": "Timeline",
+    "front": "When did this happen? NSDTS introduces trusted sources; PM-WANI approved (December 2020)",
+    "back": "2020",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_28",
+    "domain": 11,
+    "type": "Timeline",
+    "front": "When did this happen? Prefix 0 mandatory (Jan); 5Gi accepted by ITU; Semiconductor Mission; AGR & 100% FDI reforms",
+    "back": "2021",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_29",
+    "domain": 7,
+    "type": "Timeline",
+    "front": "When did this happen? Indigenous 5G Testbed (IIT Madras-led) dedicated to the nation",
+    "back": "2022 (May)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_30",
+    "domain": 9,
+    "type": "Timeline",
+    "front": "When did this happen? 4G Saturation Project approved (~24,680 uncovered villages)",
+    "back": "2022 (27 Jul)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_31",
+    "domain": 7,
+    "type": "Timeline",
+    "front": "When did this happen? 5G services launched in India; Reliance Jio launches SA True 5G",
+    "back": "2022 (1 Oct)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_32",
+    "domain": 9,
+    "type": "Timeline",
+    "front": "When did this happen? BBNL merged into BSNL; CERT-In mandates 180-day log retention",
+    "back": "2022",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_33",
+    "domain": 11,
+    "type": "Timeline",
+    "front": "When did this happen? Bharat 6G Vision; Amended BharatNet; DPDP Act; Telecom Act passed (20-21 Dec)",
+    "back": "2023",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_34",
+    "domain": 11,
+    "type": "Timeline",
+    "front": "When did this happen? DBN Rules (Aug); RoW Rules 2024 & Telecom Cyber Security Rules 2024",
+    "back": "2024",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_35",
+    "domain": 2,
+    "type": "Timeline",
+    "front": "When did this happen? BSNL runs MTNL services & RoW Rules in force (1 Jan); 5G EMF limit raised to 5 W/m² (Feb)",
+    "back": "2025 (Jan-Feb)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_36",
+    "domain": 4,
+    "type": "Timeline",
+    "front": "When did this happen? FRI introduced (May); 100 Cr internet (Jun) & broadband (Nov); Swadeshi 4G (27 Sep)",
+    "back": "2025 (May-Nov)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_37",
+    "domain": 2,
+    "type": "Timeline",
+    "front": "When did this happen? 5G EMF limit raised to 10 W/m² (aligned with ICNIRP)",
+    "back": "2026 (Sep)",
+    "hint": ""
+  },
+  {
+    "id": "fc_tl_38",
+    "domain": 3,
+    "type": "Timeline",
+    "front": "When did this happen? NBM 2.0 broadband targets & Bharat 6G Vision / 10% global 6G patents target",
+    "back": "2030",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_0",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '112' (Helpline)?",
+    "back": "Single emergency number: police, ambulance, fire (earlier police was 100) — Scenario: In immediate danger or emergency",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_1",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '1930' (Helpline)?",
+    "back": "National cybercrime helpline for online financial fraud (call within golden hour) — Scenario: Lost money to online/UPI/banking scam",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_2",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '1098' (Helpline)?",
+    "back": "CHILDLINE, free round-the-clock helpline for children in need — Scenario: Child in need of help or protection",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_3",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '1909' (Helpline)?",
+    "back": "Register for DND (NCPR) and complain about spam calls/SMS — Scenario: Receiving unsolicited spam calls or marketing SMS",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_4",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '1900' (Short Code)?",
+    "back": "SMS 'PORT <10-digit number>' for UPC; or 'CANCEL <number>' within 24h — Scenario: Porting mobile number or cancelling unauthorised port request",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_5",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '14422' (Short Code)?",
+    "back": "SMS 'KYM <15-digit IMEI>' to verify handset genuineness & blacklist status — Scenario: Buying a second-hand mobile phone",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_6",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '1963 / 1800-110-420' (Helpline)?",
+    "back": "Report incoming international calls displaying an Indian (+91) number — Scenario: Receiving a spoofed international call with +91 caller ID",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_7",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '*#06#' (USSD / MMI)?",
+    "back": "Display your phone's 15-digit IMEI number(s) — Scenario: Checking IMEI for CEIR blocking or KYM verification",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_8",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '*#07#' (USSD / MMI)?",
+    "back": "Display your phone's SAR (Specific Absorption Rate) value — Scenario: Checking handset radiation absorption (India limit 1.6 W/kg)",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_9",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '*99#' (USSD)?",
+    "back": "UPI banking on a basic phone without internet — Scenario: Making a UPI transaction from a feature phone offline",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_10",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '140' (Number Series)?",
+    "back": "Number series registered telemarketers must use for promotional calls — Scenario: Identifying legitimate promotional telemarketing calls",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_11",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '*401#' (Fraud Warning)?",
+    "back": "Call forwarding code misused by scammers ('*401# + number') to hijack voice OTPs — Scenario: Fraudster asks you to dial *401# followed by a number",
+    "hint": ""
+  },
+  {
+    "id": "fc_hl_12",
+    "domain": 13,
+    "type": "Helpline / Code",
+    "front": "When do you use '3 x Power' (Device Feature)?",
+    "back": "Press power button 3 times quickly for a panic emergency call to 112 — Scenario: Triggering quick SOS on phones sold in India",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_0",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'sancharsaathi.gov.in' (DoT) used for?",
+    "back": "Chakshu (report suspected fraud in 30 days), TAFCOP (SIMs in your name), CEIR (block lost phone), KYM, spoofed +91 reporting, wireline ISP check",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_1",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'cybercrime.gov.in' (I4C (MHA)) used for?",
+    "back": "National Cyber Crime Reporting Portal — report cybercrime / lost money",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_2",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'tarangsanchar.gov.in' (DoT) used for?",
+    "back": "View nearby mobile towers, check EMF compliance, request EMF measurement",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_3",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'TRAI DND app' (TRAI) used for?",
+    "back": "Register Do Not Disturb preferences and report spam",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_4",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'dot.gov.in' (DoT) used for?",
+    "back": "Department of Telecommunications official website",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_5",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'GatiShakti Sanchar / RoW Portal' (DoT) used for?",
+    "back": "Single-window Right of Way (RoW) approvals for laying fibre & towers",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_6",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'Saral Sanchar' (DoT) used for?",
+    "back": "Online portal for telecom licences/authorisations and registrations",
+    "hint": ""
+  },
+  {
+    "id": "fc_pt_7",
+    "domain": 13,
+    "type": "Official Portal",
+    "front": "What is 'Trusted Telecom Portal (TTP)' (NCSC / DoT) used for?",
+    "back": "Supports NSDTS trusted-sources verification for telecom equipment",
+    "hint": ""
+  },
+  {
+    "id": "fc_ab_0",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: 2FA / MFA",
+    "back": "Two-Factor / Multi-Factor Authentication",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_1",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: 5G NR",
+    "back": "5G New Radio",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_2",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: AGR",
+    "back": "Adjusted Gross Revenue",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_3",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: AI / ML",
+    "back": "Artificial Intelligence / Machine Learning",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_4",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: APK",
+    "back": "Android Package Kit",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_5",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ARPU",
+    "back": "Average Revenue Per User",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_6",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: BBNL",
+    "back": "Bharat Broadband Network Limited",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_7",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: BIS",
+    "back": "Bureau of Indian Standards",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_8",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: BSNL",
+    "back": "Bharat Sanchar Nigam Limited",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_9",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: BTS",
+    "back": "Base Transceiver Station",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_10",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CAF",
+    "back": "Customer Acquisition Form",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_11",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CANI",
+    "back": "Chennai-Andaman & Nicobar Islands submarine cable",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_12",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CBuD",
+    "back": "Call Before u Dig",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_13",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CCA",
+    "back": "Controller of Communication Accounts",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_14",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: C-DOT",
+    "back": "Centre for Development of Telematics",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_15",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CEIR",
+    "back": "Central Equipment Identity Register",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_16",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CERT-In",
+    "back": "Indian Computer Emergency Response Team",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_17",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CLI",
+    "back": "Caller Line Identification",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_18",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CNAP",
+    "back": "Calling Name Presentation",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_19",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CNPN",
+    "back": "Captive Non-Public Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_20",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: COW",
+    "back": "Cell on Wheels",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_21",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CSC",
+    "back": "Common Services Centre",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_22",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: CSSR",
+    "back": "Call Setup Success Rate",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_23",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DBN",
+    "back": "Digital Bharat Nidhi",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_24",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DBT",
+    "back": "Direct Benefit Transfer",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_25",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DDoS",
+    "back": "Distributed Denial-of-Service",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_26",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DHCP",
+    "back": "Dynamic Host Configuration Protocol",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_27",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DIP",
+    "back": "Digital Intelligence Platform",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_28",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DLI",
+    "back": "Design Linked Incentive",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_29",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DLT",
+    "back": "Distributed Ledger Technology",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_30",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DND",
+    "back": "Do Not Disturb",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_31",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DNS",
+    "back": "Domain Name System",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_32",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DoT",
+    "back": "Department of Telecommunications",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_33",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DPDP",
+    "back": "Digital Personal Data Protection (Act, 2023)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_34",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: DTH",
+    "back": "Direct To Home (satellite TV)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_35",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: EDGE",
+    "back": "Enhanced Data rates for GSM Evolution",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_36",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: eMBB",
+    "back": "Enhanced Mobile Broadband",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_37",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: EMF",
+    "back": "Electromagnetic Field",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_38",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: EPC",
+    "back": "Evolved Packet Core (4G core)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_39",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: eSIM",
+    "back": "Embedded SIM",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_40",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: FDI",
+    "back": "Foreign Direct Investment",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_41",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: FRI",
+    "back": "Financial Fraud Risk Indicator",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_42",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: FTTH",
+    "back": "Fibre To The Home",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_43",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GEO / LEO",
+    "back": "Geostationary Earth Orbit / Low Earth Orbit",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_44",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GMPCS",
+    "back": "Global Mobile Personal Communication by Satellite",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_45",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: gNB",
+    "back": "5G base station (next-generation NodeB)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_46",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GNSS / GPS",
+    "back": "Global Navigation Satellite System / Global Positioning System",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_47",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GP",
+    "back": "Gram Panchayat",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_48",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GPON",
+    "back": "Gigabit Passive Optical Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_49",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GPRS",
+    "back": "General Packet Radio Service",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_50",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: GSM",
+    "back": "Global System for Mobile Communications",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_51",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: HAPS",
+    "back": "High-Altitude Platform Station",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_52",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: HLR / VLR",
+    "back": "Home / Visitor Location Register",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_53",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: HTTPS",
+    "back": "Hypertext Transfer Protocol Secure",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_54",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: I4C",
+    "back": "Indian Cyber Crime Coordination Centre",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_55",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ICNIRP",
+    "back": "International Commission on Non-Ionizing Radiation Protection",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_56",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ICR",
+    "back": "Intra-Circle Roaming",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_57",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ILD / NLD",
+    "back": "International / National Long Distance",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_58",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IMC",
+    "back": "India Mobile Congress",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_59",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IMEI",
+    "back": "International Mobile Equipment Identity",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_60",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IMSI",
+    "back": "International Mobile Subscriber Identity",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_61",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IoT",
+    "back": "Internet of Things",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_62",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IP-I",
+    "back": "Infrastructure Provider (Category I)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_63",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ISAC",
+    "back": "Integrated Sensing and Communication",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_64",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ISD / STD",
+    "back": "International / Subscriber Trunk Dialling",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_65",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ISP",
+    "back": "Internet Service Provider",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_66",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ITU",
+    "back": "International Telecommunication Union",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_67",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IVR",
+    "back": "Interactive Voice Response",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_68",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: IXP",
+    "back": "Internet Exchange Point",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_69",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: KLI",
+    "back": "Kochi-Lakshadweep Islands submarine cable",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_70",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: KYC / KYM",
+    "back": "Know Your Customer / Know Your Mobile",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_71",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: LSA",
+    "back": "Licensed Service Area",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_72",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: LTE",
+    "back": "Long Term Evolution",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_73",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: M2M",
+    "back": "Machine to Machine",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_74",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: MIMO",
+    "back": "Multiple Input Multiple Output",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_75",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: mMTC",
+    "back": "Massive Machine-Type Communication",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_76",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: MMS / SMS",
+    "back": "Multimedia / Short Message Service",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_77",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: MNP",
+    "back": "Mobile Number Portability",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_78",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: MTCTE",
+    "back": "Mandatory Testing and Certification of Telecom Equipment",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_79",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: MTNL",
+    "back": "Mahanagar Telephone Nigam Limited",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_80",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NavIC",
+    "back": "Navigation with Indian Constellation",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_81",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NAT",
+    "back": "Network Address Translation",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_82",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NBM",
+    "back": "National Broadband Mission",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_83",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NCCS",
+    "back": "National Centre for Communication Security",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_84",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NCIIPC",
+    "back": "National Critical Information Infrastructure Protection Centre",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_85",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NDCP",
+    "back": "National Digital Communications Policy (2018)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_86",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NFAP",
+    "back": "National Frequency Allocation Plan",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_87",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NFC",
+    "back": "Near Field Communication",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_88",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NOFN",
+    "back": "National Optical Fibre Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_89",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NPCI",
+    "back": "National Payments Corporation of India",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_90",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NSA / SA",
+    "back": "Non-Standalone / Standalone (5G)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_91",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NSDTS",
+    "back": "National Security Directive on Telecom Sector",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_92",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: NTN",
+    "back": "Non-Terrestrial Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_93",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: OEM",
+    "back": "Original Equipment Manufacturer",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_94",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: OFC",
+    "back": "Optical Fibre Cable",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_95",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: ONT",
+    "back": "Optical Network Terminal",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_96",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: OPGW",
+    "back": "Optical Ground Wire",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_97",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: OTP",
+    "back": "One Time Password",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_98",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: OTT",
+    "back": "Over-The-Top (services)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_99",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PCO",
+    "back": "Public Call Office",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_100",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PDO / PDOA",
+    "back": "Public Data Office / PDO Aggregator",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_101",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PLI",
+    "back": "Production Linked Incentive",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_102",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PLMN",
+    "back": "Public Land Mobile Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_103",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PM-WANI",
+    "back": "Prime Minister Wi-Fi Access Network Interface",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_104",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PoE",
+    "back": "Power over Ethernet",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_105",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: PoI / PoA",
+    "back": "Proof of Identity / Proof of Address",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_106",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: QKD",
+    "back": "Quantum Key Distribution",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_107",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: QoS",
+    "back": "Quality of Service",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_108",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: RAN",
+    "back": "Radio Access Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_109",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: RF",
+    "back": "Radio Frequency",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_110",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: RoW",
+    "back": "Right of Way",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_111",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: RSRP",
+    "back": "Reference Signal Received Power",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_112",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: SACFA",
+    "back": "Standing Advisory Committee on Radio Frequency Allocation",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_113",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: SAR",
+    "back": "Specific Absorption Rate",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_114",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: SBA",
+    "back": "Service-Based Architecture",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_115",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: SIM",
+    "back": "Subscriber Identity Module",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_116",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TAFCOP",
+    "back": "Telecom Analytics for Fraud management and Consumer Protection",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_117",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TCCCPR",
+    "back": "Telecom Commercial Communications Customer Preference Regulations",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_118",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TCIL",
+    "back": "Telecommunications Consultants India Limited",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_119",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TCP",
+    "back": "Transmission Control Protocol",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_120",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TDSAT",
+    "back": "Telecom Disputes Settlement and Appellate Tribunal",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_121",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TEC",
+    "back": "Telecommunication Engineering Centre",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_122",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TERM",
+    "back": "Telecom Enforcement, Resource and Monitoring",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_123",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TRAI",
+    "back": "Telecom Regulatory Authority of India",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_124",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TSDSI",
+    "back": "Telecommunications Standards Development Society, India",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_125",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TSP",
+    "back": "Telecom Service Provider",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_126",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: TTDF",
+    "back": "Telecom Technology Development Fund",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_127",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: UCC",
+    "back": "Unsolicited Commercial Communication",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_128",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: UIDAI",
+    "back": "Unique Identification Authority of India",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_129",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: UPC",
+    "back": "Unique Porting Code",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_130",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: UPI",
+    "back": "Unified Payments Interface",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_131",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: URL",
+    "back": "Uniform Resource Locator",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_132",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: URLLC",
+    "back": "Ultra-Reliable Low-Latency Communication",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_133",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: USOF",
+    "back": "Universal Service Obligation Fund",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_134",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: VNO",
+    "back": "Virtual Network Operator",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_135",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: VoLTE / VoNR",
+    "back": "Voice over LTE / Voice over New Radio",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_136",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: VoWiFi",
+    "back": "Voice over Wi-Fi (Wi-Fi Calling)",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_137",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: VPN",
+    "back": "Virtual Private Network",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_138",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: VSAT",
+    "back": "Very Small Aperture Terminal",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_139",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: VSNL",
+    "back": "Videsh Sanchar Nigam Limited",
+    "hint": "Appendix B"
+  },
+  {
+    "id": "fc_ab_140",
+    "domain": 13,
+    "type": "Abbreviation",
+    "front": "Expand the abbreviation: WPC",
+    "back": "Wireless Planning and Coordination (Wing)",
+    "hint": "Appendix B"
+  }
+]

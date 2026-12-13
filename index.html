@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telecom Quiz Master — All-India Telecom Quiz Learning System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="tricolor-bar">
+    <span class="tri-saffron"></span>
+    <span class="tri-white"></span>
+    <span class="tri-green"></span>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">DoT</div>
+        <div>
+          <div class="brand-title">Telecom Quiz Master</div>
+          <div class="brand-sub">Booklet v1.2 • 12 Domains</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="navList">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon">📊</span> Dashboard
+        </button>
+        <button class="nav-btn" data-view="study">
+          <span class="nav-icon">📖</span> Study Booklet
+        </button>
+        <button class="nav-btn" data-view="flashcards">
+          <span class="nav-icon">🧠</span> Flashcards (SRS)
+          <span class="badge" id="dueBadge">0</span>
+        </button>
+        <button class="nav-btn" data-view="quiz">
+          <span class="nav-icon">⚡</span> Quiz & Mock Exam
+        </button>
+        <button class="nav-btn" data-view="drills">
+          <span class="nav-icon">🎯</span> Memory Drills
+        </button>
+        <button class="nav-btn" data-view="search">
+          <span class="nav-icon">🔎</span> Instant Search
+        </button>
+      </nav>
+
+      <div class="sidebar-stats">
+        <div class="stat-pill">
+          <span>Streak</span>
+          <strong id="sidebarStreak">0 days</strong>
+        </div>
+        <div class="stat-pill">
+          <span>Mastered</span>
+          <strong id="sidebarMastered">0%</strong>
+        </div>
+        <div class="stat-pill">
+          <span>XP</span>
+          <strong id="sidebarXp">0</strong>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sync-status" id="syncStatus">Local storage active</div>
+        <button class="btn-ghost btn-sm" id="resetProgressBtn">Reset Progress</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <!-- DASHBOARD VIEW -->
+      <section class="view active" id="view-dashboard">
+        <header class="page-header">
+          <div>
+            <h1>All-India Telecom Quiz Mastery Hub</h1>
+            <p class="muted">Complete learning & memorisation system for Classes 9–12 • Zonal: 1 Feb 2027 • Grand Finale: 2 Feb 2027 (New Delhi)</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn-primary" onclick="app.startDueReview()">Review Due Cards (<span id="heroDueCount">0</span>)</button>
+            <button class="btn-amber" onclick="app.launchMockExam(25)">25-Q Mock Quiz</button>
+            <button class="btn-secondary" onclick="app.launchRapidFire()">60s Rapid Fire</button>
+          </div>
+        </header>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Overall Mastery</div>
+            <div class="kpi-value" id="kpiMastery">0%</div>
+            <div class="kpi-sub" id="kpiCardsReviewed">0 / 0 flashcards reviewed</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Due For Review</div>
+            <div class="kpi-value" id="kpiDue">0</div>
+            <div class="kpi-sub">SM-2 Spaced Repetition queue</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Quiz Accuracy</div>
+            <div class="kpi-value" id="kpiAccuracy">—</div>
+            <div class="kpi-sub" id="kpiQuizzesTaken">0 quizzes completed</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Study Streak</div>
+            <div class="kpi-value" id="kpiStreak">0 days</div>
+            <div class="kpi-sub" id="kpiXp">0 Total XP</div>
+          </div>
+        </div>
+
+        <div class="section-title-row">
+          <h2>12 Study Domains — Mastery Map</h2>
+          <span class="muted">Click any domain to study notes or drill its flashcards</span>
+        </div>
+        <div class="domain-grid" id="dashboardDomainGrid"></div>
+
+        <div class="split-cards">
+          <div class="panel">
+            <h3>Competition Structure (Pages 1–2)</h3>
+            <div id="competitionRoundsList" class="compact-list"></div>
+          </div>
+          <div class="panel">
+            <h3>Recent Quiz Attempts</h3>
+            <div id="recentQuizzesList" class="compact-list">
+              <p class="muted">No quizzes taken yet. Try a Domain Drill or 25-Q Mock Quiz!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STUDY BOOKLET VIEW -->
+      <section class="view" id="view-study">
+        <header class="page-header">
+          <div>
+            <h1>Interactive Study Booklet</h1>
+            <p class="muted">Read every domain like a story, then toggle Memory Blur to test yourself on numbers, dates, and terms.</p>
+          </div>
+          <div class="header-actions">
+            <label class="toggle-chip">
+              <input type="checkbox" id="memoryBlurToggle" />
+              <span>Active Recall Blur (hide numbers/terms)</span>
+            </label>
+          </div>
+        </header>
+
+        <div class="study-layout">
+          <div class="domain-selector" id="studyDomainList"></div>
+          <div class="study-reader panel" id="studyReader"></div>
+        </div>
+      </section>
+
+      <!-- FLASHCARDS (SRS) VIEW -->
+      <section class="view" id="view-flashcards">
+        <header class="page-header">
+          <div>
+            <h1>Spaced Repetition Flashcards (SM-2)</h1>
+            <p class="muted">Review cards right before you forget them. Keyboard: <code>Space</code> to flip, <code>1–4</code> to grade.</p>
+          </div>
+          <div class="header-actions filters-row">
+            <select id="fcDomainFilter" class="select-input"></select>
+            <select id="fcTypeFilter" class="select-input">
+              <option value="all">All Card Types</option>
+              <option value="Fact & Number">Facts & Numbers</option>
+              <option value="Key Term">Key Terms</option>
+              <option value="Quick Revision">Quick Revision</option>
+              <option value="Timeline">Timeline Years</option>
+              <option value="Helpline / Code">Helplines & Codes</option>
+              <option value="Official Portal">Official Portals</option>
+              <option value="Abbreviation">Abbreviations (Appendix B)</option>
+            </select>
+            <label class="toggle-chip">
+              <input type="checkbox" id="fcDueOnlyToggle" checked />
+              <span>Due Only</span>
+            </label>
+          </div>
+        </header>
+
+        <div class="flashcard-stage" id="flashcardStage"></div>
+      </section>
+
+      <!-- QUIZ & MOCK EXAM VIEW -->
+      <section class="view" id="view-quiz">
+        <header class="page-header">
+          <div>
+            <h1>Active Recall Quiz & Mock Competition</h1>
+            <p class="muted">109 curated booklet MCQs + dynamically generated drills across all 141 abbreviations, 39 dates & 21 codes/portals.</p>
+          </div>
+        </header>
+
+        <div id="quizSetupPanel" class="panel quiz-setup">
+          <div class="setup-grid">
+            <div>
+              <label class="field-label">Mode</label>
+              <select id="quizModeSelect" class="select-input full">
+                <option value="standard">Practice Quiz (Immediate Explanations)</option>
+                <option value="mock">Mock Competition (Timed, Review at End)</option>
+                <option value="rapid">60-Second Rapid Fire (Numbers, Dates & Acronyms)</option>
+                <option value="tricky">Tricky / High-Yield Only</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label">Domain Scope</label>
+              <select id="quizDomainSelect" class="select-input full"></select>
+            </div>
+            <div>
+              <label class="field-label">Question Count</label>
+              <select id="quizCountSelect" class="select-input full">
+                <option value="10">10 Questions</option>
+                <option value="20" selected>20 Questions</option>
+                <option value="25">25 Questions (Mock Round)</option>
+                <option value="50">50 Questions (Full Marathon)</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label">Include Auto-Generated Drills</label>
+              <select id="quizGenSelect" class="select-input full">
+                <option value="mixed" selected>Curated + Abbreviations/Dates/Codes</option>
+                <option value="curated">Curated Booklet MCQs Only</option>
+                <option value="generated">Abbreviations, Dates & Codes Only</option>
+              </select>
+            </div>
+          </div>
+          <div class="setup-actions">
+            <button class="btn-primary btn-lg" id="startQuizBtn">Start Quiz</button>
+          </div>
+        </div>
+
+        <div id="quizActivePanel" class="panel hidden"></div>
+        <div id="quizResultPanel" class="panel hidden"></div>
+      </section>
+
+      <!-- MEMORY DRILLS VIEW -->
+      <section class="view" id="view-drills">
+        <header class="page-header">
+          <div>
+            <h1>High-Yield Memory Drills</h1>
+            <p class="muted">Master the exact quiz traps: timelines, Appendix B abbreviations, and Appendix A helplines/portals.</p>
+          </div>
+          <div class="tab-pills" id="drillTabs">
+            <button class="tab-pill active" data-drill="abbreviations">Appendix B: Abbreviations (141)</button>
+            <button class="tab-pill" data-drill="helplines">Appendix A: Helplines & Portals</button>
+            <button class="tab-pill" data-drill="timeline">Timeline (1850–2030)</button>
+          </div>
+        </header>
+
+        <div id="drillContent" class="panel"></div>
+      </section>
+
+      <!-- INSTANT SEARCH VIEW -->
+      <section class="view" id="view-search">
+        <header class="page-header">
+          <div>
+            <h1>Instant Booklet Search</h1>
+            <p class="muted">Search any term, year, number, section, or concept across all 12 domains, Appendix A, Appendix B, and MCQs.</p>
+          </div>
+        </header>
+
+        <div class="panel">
+          <input type="search" id="globalSearchInput" class="search-input" placeholder="Try: 1995, 5Gi, Chakshu, 66A, NavIC, 700 MHz, *#07#, CANI, TTDF..." />
+          <div id="searchResults" class="search-results"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="bundle_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
